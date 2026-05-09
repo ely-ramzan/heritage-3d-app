@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+
+# Vite
+.vite
+
+# Local / machine-only (keep secrets out of git)
+*.local
+
+# Env files with secrets (track `.env.example` if you add one)
+.env
+.env.*
+!.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tooling caches
+.eslintcache
+*.tsbuildinfo
+
+# ---
+# `public/` is intentionally fully tracked (favicon, models, HDRIs, etc.).
+# Avoid adding rules like `*.glb` or `public/models/` here if you want those committed.
